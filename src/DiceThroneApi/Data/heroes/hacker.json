@@ -1,0 +1,17 @@
+{
+  "id": "hacker",
+  "name": "Hacker (Nexus preview)",
+  "objectives": [
+    { "name": "Reconfigure (3)", "notation": "[(123)(123)(123)]", "damage": 4 },
+    { "name": "Reconfigure (4)", "notation": "[(123)(123)(123)(123)]", "damage": 5 },
+    { "name": "Reconfigure (5)", "notation": "[(123)(123)(123)(123)(123)]", "damage": 7 },
+    { "name": "Hardware (Small)", "notation": "SmallStraight", "damage": 8, "tokens": ["R.A.M."] },
+    { "name": "Hardware (Large)", "notation": "LargeStraight", "damage": 9, "tokens": ["R.A.M.", "Virus"] },
+    { "name": "Master Hack", "notation": "[(123)(123)(123)44]", "damage": 8, "tokens": ["Virus", "Virus"] },
+    { "name": "Glitch Injection", "notation": "[555]", "damage": 5, "bypassDefense": true, "tokens": ["Malware"] },
+    { "name": "Untraceable", "notation": "[6666]", "damage": 6, "bypassDefense": true, "tokens": ["Malware", "Virus", "Virus"] },
+    { "name": "Screen Presence", "notation": "[566]", "damage": 8 },
+    { "name": "Enter the Mainframe", "notation": "[(123)456]", "damage": 3, "tokens": ["Virus"] },
+    { "name": "Server Meltdown!", "notation": "[66666]", "damage": 11, "bypassDefense": true, "tokens": ["Malware", "Virus", "Virus", "Virus"] }
+  ]
+}

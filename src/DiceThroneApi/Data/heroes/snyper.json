@@ -1,0 +1,16 @@
+{
+  "id": "snyper",
+  "name": "Snyper (Nexus preview)",
+  "objectives": [
+    { "name": "Ballistics (3)", "notation": "[(123)(123)(123)]", "damage": 5 },
+    { "name": "Ballistics (4)", "notation": "[(123)(123)(123)(123)]", "damage": 6 },
+    { "name": "Ballistics (5)", "notation": "[(123)(123)(123)(123)(123)]", "damage": 7 },
+    { "name": "Skillshot", "notation": "[(45)(45)(45)6]", "cards": 1, "tokens": ["Intel", "Intel", "Ricochet"] },
+    { "name": "Wallbang", "notation": "[(123)(123)(45)(45)(45)]", "damage": 6, "tokens": ["Lock-On"] },
+    { "name": "Pinpoint Accuracy", "notation": "[(123)666]", "damage": 8, "tokens": ["Lock-On", "Lock-On"] },
+    { "name": "Steady Aim", "notation": "SmallStraight", "damage": 7, "tokens": ["Ricochet"] },
+    { "name": "Precision Fire", "notation": "[6666]", "damage": 5, "bypassDefense": true, "tokens": ["Intel", "Lock-On", "Lock-On", "Ricochet"] },
+    { "name": "Piercing Shot", "notation": "LargeStraight", "damage": 8, "tokens": ["Lock-On", "Ricochet"] },
+    { "name": "Headshot!", "notation": "[66666]", "damage": 12, "bypassDefense": true, "tokens": ["Lock-On"] }
+  ]
+}

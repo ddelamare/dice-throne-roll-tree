@@ -1,0 +1,11 @@
+# Nexus preview hero data (December 2026)
+
+The four hero definitions are based on pre-release boards from the [Nexus campaign](https://www.kickstarter.com/projects/dicethrone/dice-throne-nexus), reproduced in [the hands-on preview photographs](https://www.theouterhaven.net/dice-throne-nexus-hands-on-first-look-at-4-new-heroes/) and transcribed in Dice Throne Academy's preview kits:
+- [Hacker](https://dtacademy.dev/nexus-hacker) — faces 1–3 Haptics, 4 Code, 5 Access, 6 Kernel.
+- [Snyper](https://dtacademy.dev/nexus-snyper) — faces 1–3 Snipe, 4–5 Tagged, 6 Scope.
+- [Punch-A-Tron 3000](https://dtacademy.dev/nexus-punch-a-tron-3000) — faces 1–3 Punch, 4–5 Juice, 6 Fury.
+- [Phantom Runner](https://dtacademy.dev/nexus-phantom-runner) — faces 1–3 Blade, 4–5 Grid, 6 Ghost.
+
+Only base offensive objectives are included, matching the existing hero files; no speculative upgrades, defensive objectives, or art. Names in the selector explicitly say Nexus preview. Verify against final physical boards when released. Shield Maiden already exists and is unchanged.
+
+The roll requirements are independent of valuation. The existing integer-only damage/benefit model cannot represent the full kit. Fixed damage, guaranteed status gains, and direct heals/draws are represented; conditional effects and costs are not assumed. For variable bonus dice, use rounded unassisted mean damage: Hacker Screen Presence = 8 (6 + 2); Punch-A-Tron Rage Bomb = 11 (mean 10.5); One-Two Punch = 8 (mean 8 1/3); Phantom Runner Doppelgang Dart = 7. Master Hack earns 2 Virus in expectation. Enter the Mainframe assumes the newly inflicted Virus and no previous Virus, for 3 damage. Phantom Pace large uses the printed 7 base damage without the variable Ghost Step bonus. Conditional Ghost Step rewards, variable bonus-roll tokens, the optional second Lock-On/Prone from Headshot, enemy CP loss, and Snyper's deck-dependent effects are not modeled directly. Ricochet is a configurable valuation proxy in the token list, not a literal status token or guaranteed damage. No kit-specific token prices are assumed. Advisor scores are therefore approximate; the probability calculation is for the specified roll requirements only.

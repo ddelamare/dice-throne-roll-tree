@@ -246,6 +246,35 @@ public class RollControllerTests
         Assert.Empty(summary.HeroUsage);
     }
 
+    [Theory]
+    [InlineData("hacker", "Master Hack", 11, "12344", "12345")]
+    [InlineData("hacker", "Glitch Injection", 11, "15556", "14456")]
+    [InlineData("hacker", "Screen Presence", 11, "15661", "14661")]
+    [InlineData("snyper", "Skillshot", 10, "14456", "14455")]
+    [InlineData("punchatron3000", "Rage Bomb", 10, "14666", "13666")]
+    [InlineData("phantomrunner", "Wraith Walk", 9, "12346", "12345")]
+    public async Task NexusPreviewHero_LoadsAndMatchesBoardObjective(
+        string heroId, string objectiveName, int count, string match, string miss)
+    {
+        using var env = CreateTestEnvironment();
+        var service = new HeroService(env, new DiceNotationParser());
+        var hero = Assert.IsType<Hero>(await service.GetHeroByIdAsync(heroId));
+        Assert.Contains("Nexus preview", hero.Name);
+        Assert.Equal(count, hero.Objectives.Count);
+        var objective = Assert.Single(hero.Objectives, obj => obj.Name == objectiveName);
+        var matcher = new ObjectiveMatcher();
+        var matchedDice = new System.Collections.Generic.List<int>();
+        var missedDice = new System.Collections.Generic.List<int>();
+        foreach (char die in match) matchedDice.Add(die - '0');
+        foreach (char die in miss) missedDice.Add(die - '0');
+        Assert.True(matcher.IsMatch(matchedDice, objective));
+        Assert.False(matcher.IsMatch(missedDice, objective));
+        var ultimate = Assert.Single(hero.Objectives, obj => obj.Notation == "[66666]");
+        Assert.True(ultimate.BypassDefense);
+        Assert.Contains(await service.GetAllHeroesAsync(), h => h.Id == heroId);
+        Assert.NotNull(await service.GetHeroByIdAsync("shieldmaiden"));
+    }
+
     private sealed class FakeWebHostEnvironment : IWebHostEnvironment, IDisposable
     {
         public string EnvironmentName { get; set; } = string.Empty;

@@ -1,0 +1,16 @@
+{
+  "id": "punchatron3000",
+  "name": "Punch-A-Tron 3000 (Nexus preview)",
+  "objectives": [
+    { "name": "Turbo Fists (3)", "notation": "[(123)(123)(123)]", "damage": 5 },
+    { "name": "Turbo Fists (4)", "notation": "[(123)(123)(123)(123)]", "damage": 6 },
+    { "name": "Turbo Fists (5)", "notation": "[(123)(123)(123)(123)(123)]", "damage": 7 },
+    { "name": "Tempered Approach", "notation": "[(123)(45)(45)6]", "heal": 2, "tokens": ["Fuel Cell", "Suckerpunch"] },
+    { "name": "Bubbling Anger", "notation": "[(123)(123)(45)(45)(45)]", "damage": 7, "tokens": ["Suckerpunch"] },
+    { "name": "Rage Bomb", "notation": "[(45)666]", "damage": 11 },
+    { "name": "One-Two Punch", "notation": "SmallStraight", "damage": 8 },
+    { "name": "Cyber Uppercut", "notation": "[6666]", "damage": 8, "bypassDefense": true, "tokens": ["Fuel Cell"] },
+    { "name": "Powered Punch", "notation": "LargeStraight", "damage": 10, "tokens": ["Fuel Cell"] },
+    { "name": "Radioaction!", "notation": "[66666]", "damage": 13, "bypassDefense": true, "tokens": ["Suckerpunch", "Fuel Cell"] }
+  ]
+}
